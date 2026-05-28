@@ -1,0 +1,3 @@
+[submodule "original/autoresearch"]
+	path = original/autoresearch
+	url = https://github.com/karpathy/autoresearch.git
